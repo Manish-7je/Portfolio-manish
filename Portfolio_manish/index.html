@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manish-Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left"><span style="color: rgb(200, 153, 224);">Manish</span>Portfolio</div>
+            <div class="right"></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="">Projects</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <main>
+        <section class="firstsection">
+            <video class="back-vid" autoplay loop muted plays-inline src="galaxy.mp4"></video>
+            <div class="leftsection">Hi, My name is <span class="color">Manish</span>
+                <div>and I am a <span id="element"></span></div>
+                <p style="font-size: 1.1rem; margin-top: 20px; max-width: 90%;">
+                    I craft responsive websites and interactive web applications. 
+                    Currently focused on mastering the art of Frontend Development.
+                </p>
+                </div>
+
+            <div class="rightsection">
+                <video class="vid" autoplay loop muted plays-inline src="webanim.mp4"></video>
+            </div>
+        </section>
+        <hr>
+        <section class="secondsection">
+            <h1 style="text-align: center; margin-bottom: 30px;">Featured Project</h1>
+
+            <div class="project-card" style="margin-bottom: 20px;">
+                <h2>Scalezix Website Replica</h2>
+                <p style="font-size: 1.2rem; color: #ddd; margin-top: 10px; line-height: 1.5;">
+                    <strong>Context:</strong> Developed during my Web Development Internship at Scalezix.
+                </p>
+                <p style="font-size: 1.1rem; color: #bbb; margin-top: 10px; line-height: 1.5;">
+                    <strong>The Challenge:</strong> To reverse-engineer and replicate the official corporate website of Scalezix using vanilla technologies, ensuring pixel-perfect design accuracy.
+                </p>
+                <p style="font-size: 1.1rem; color: #bbb; margin-top: 10px; line-height: 1.5;">
+                    <strong>Tech Stack:</strong> HTML5, CSS3 (Flexbox & Grid), Responsive Media Queries.
+                </p>
+                <p style="font-size: 1.1rem; color: #bbb; margin-top: 10px; line-height: 1.5;">
+                    <strong>Key Features:</strong> Fully responsive navigation, optimized asset loading, and a grid-based layout that adapts to mobile, tablet, and desktop screens.
+                </p>
+            </div>
+            <div class="image-grid">
+             <img src="scale1.png" alt="image">
+             <img src="scale2.png" alt="image">
+             <img src="scale4.png" alt="image">
+             <img src="scale5.png" alt="image">
+             <img src="scale6.png" alt="image">
+             <img src="scale7.png" alt="image">
+             <img src="scale3.png" alt="image">
+             </div>
+         </section>
+         
+    </main>
+   </main>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <span class="footer-logo"><span style="color: rgb(200, 153, 224);">Manish</span>Portfolio</span>
+                <p class="footer-desc">Frontend Developer focused on building clean, responsive websites.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h3>Follow Me</h3>
+                <div class="social-icons">
+                    <a href="https://github.com/Manish-7je" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:manishsahu8684@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="https://app.netlify.com/projects/scalezix-replic/"><img src="netlify.png"></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Manish Portfolio</p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Frontend developer', 'and a Web Developer'],
+      typeSpeed: 70,
+      loop:true,
+      loopcount:Infinity,
+    });
+  </script>
+
+</body>
+
+</html>

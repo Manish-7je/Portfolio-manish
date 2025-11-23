@@ -1,0 +1,418 @@
+/* =========================================
+   GLOBAL & NAV STYLES (Shared across all pages)
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(0, 0, 33);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: rgb(1, 1, 48);
+    z-index: 10;
+    border-bottom: 1px solid rgb(67, 67, 116);
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+}
+
+nav .left {
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0 23px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.3s ease-in-out;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: rgb(157, 82, 195);
+}
+
+/* =========================================
+   HOME PAGE STYLES (index.html)
+   ========================================= */
+.firstsection {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    min-height: 80vh;
+    padding: 0 5%;
+}
+
+.firstsection>div {
+    width: 50%;
+    margin-left: 20px;
+}
+
+.leftsection {
+    font-size: 2.5rem;
+}
+
+.leftsection div {
+    font-size: 1.75rem;
+    margin-top: 10px;
+}
+
+.color {
+    color: blueviolet;
+}
+
+.rightsection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.vid {
+    width: 90%;
+    border-radius: 6px;
+    object-fit: cover;
+    border: 3px solid rgb(34, 34, 36);
+    box-shadow: 0 0 25px rgb(46, 45, 46);
+}
+
+.back-vid {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    opacity: 0.2;
+}
+
+#element {
+    color: blueviolet;
+}
+
+main hr {
+    border: 0;
+    background-color: purple;
+    margin: 40px 84px;
+    height: 1.2px;
+}
+
+.secondsection {
+    max-width: 80vw;
+    margin: auto;
+    height: auto; 
+    color: rgb(227, 167, 167);
+}
+
+.secondsection h1 {
+    text-decoration: underline;
+}
+
+.secondsection h2 {
+    margin-top: 20px;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 10px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.secondsection img {
+    display: flex;
+    flex-direction: column;
+    max-width: 80vh;
+    margin-top: 60px;
+}
+
+
+.about-section {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: left;
+}
+
+.about-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: rgb(200, 153, 224);
+}
+
+.about-content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.about-content p:last-child {
+    margin-bottom: 0;
+}
+
+.social-links {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.social-links a {
+    color: white;
+    font-size: 2rem;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: rgb(200, 153, 224);
+}
+
+
+.contact-section {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-section h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #1a1a4a;
+    color: white;
+}
+
+button[type="submit"] {
+    padding: 15px;
+    background-color: rgb(200, 153, 224);
+    color: rgb(0, 0, 33);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: rgb(178, 127, 205);
+}
+
+.secondsection {
+    height: auto !important; 
+    padding-bottom: 50px;
+    overflow: visible;
+}
+
+footer {
+    background-color: rgb(1, 1, 48);
+    color: white;
+    padding: 40px 0 20px;
+    border-top: 1px solid rgb(67, 67, 116);
+    width: 100%;
+    position: relative;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+/* Footer Columns */
+.footer-about, .footer-links, .footer-socials {
+    margin-bottom: 20px;
+}
+
+.footer-about {
+    max-width: 350px;
+}
+
+.footer-logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.footer-desc {
+    color: rgb(176, 176, 176);
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.footer-links h3, .footer-socials h3 {
+    color: rgb(200, 153, 224);
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: rgb(176, 176, 176);
+    font-size: 0.95rem;
+    line-height: 2;
+    transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: rgb(200, 153, 224);
+    padding-left: 5px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.4rem;
+    transition: 0.3s;
+}
+.social-icons img {
+    max-width: 28px;
+}
+
+.social-icons a:hover {
+    color: rgb(200, 153, 224);
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgb(67, 67, 116);
+    color: gray;
+    font-size: 0.85rem;
+}
+
+/* Mobile adjustments */
+@media screen and (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-about, .footer-links, .footer-socials {
+        width: 100%;
+        align-items: center;
+    }
+    
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+
+/* =========================================
+   MEDIA QUERIES (Responsive Design)
+   ========================================= */
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    nav .left {
+        margin-bottom: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .firstsection {
+        flex-direction: column-reverse;
+        text-align: center;
+        margin: 80px 0;
+    }
+
+    .firstsection>div {
+        width: 90%;
+    }
+
+    .rightsection {
+        margin-bottom: 40px;
+    }
+}
